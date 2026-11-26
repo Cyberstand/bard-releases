@@ -1,0 +1,8 @@
+[Flatpak Repo]
+Title=Bard
+Url=https://raw.githubusercontent.com/Cyberstand/bard-releases/main/flatpak/repo
+Homepage=https://github.com/Cyberstand/bard-releases
+Comment=Bard music player for Linux (Libadwaita, Wayland)
+Description=Official Flatpak repository for Bard, a local music player with a Libadwaita look, gapless playback, synced lyrics, Bard Wrapped, and Bard Link.
+Icon=https://raw.githubusercontent.com/Cyberstand/bard-releases/main/screenshots/icon-128.png
+DefaultBranch=stable
